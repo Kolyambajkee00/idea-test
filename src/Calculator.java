@@ -30,6 +30,7 @@ public class Calculator {
                     break;
                }
                System.out.println(operand1);
+               System.out.println(")))))");
         }
     }
 }
